@@ -46,7 +46,7 @@ header p {
   margin: 0;
 }
 
-header > a {
+header a {
   color: #65656e;
   text-decoration: none;
   display: grid;
@@ -57,16 +57,7 @@ header > a {
   border-radius: 10px;
 }
 
-header > a:hover {
-  color: #222;
-}
-
-header .also {
-  color: inherit;
-  text-underline-offset: 2px;
-}
-
-header .also:hover {
+header a:hover {
   color: #222;
 }
 

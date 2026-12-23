@@ -10,6 +10,9 @@ model. Predictions are approximate, especially for unfamiliar names.
 
 The demo uses CPU inference. A WebGPU runtime is also included.
 
+[Blorange](https://github.com/arihantbansal/blorange) is a font with a smaller version of
+this model inside.
+
 ## Run locally
 
 ```sh
@@ -19,13 +22,6 @@ bun run dev
 ```
 
 The trained model is included.
-
-## Blorange, the font
-
-[![Five color phrases, each drawn in the color it describes](web/public/blorange/card.png)](https://arihantbansal.com/gpu-color/blorange/)
-
-[Blorange](font/README.md) is a font with a smaller version of this network inside. It
-colors what you type without any script.
 
 ## Test and build
 

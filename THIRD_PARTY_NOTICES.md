@@ -9,8 +9,3 @@ No gpu-lexer code or weights are included.
 
 Dependency licenses remain with their respective packages. The MIT license
 covers this project's code and included model weights.
-
-Blorange is a modified version of [Geist](https://github.com/vercel/geist-font) SemiBold.
-`font/base/` and `web/public/blorange/Blorange.*` are under the
-[SIL Open Font License](font/OFL.txt). Its network also trained on common English words
-from [wordfreq](https://github.com/rspeer/wordfreq); the word list is not included.

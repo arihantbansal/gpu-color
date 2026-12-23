@@ -9,4 +9,3 @@ web/dist/
 .DS_Store
 .vercel/
 .vercel
-.pytest_cache/
